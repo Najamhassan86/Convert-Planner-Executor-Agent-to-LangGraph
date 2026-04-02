@@ -1,0 +1,4 @@
+langgraph
+langchain-mcp-adapters
+mcp
+tavily-python
